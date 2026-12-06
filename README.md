@@ -16,4 +16,4 @@ Certifique-se de ter o compilador `gcc` (com suporte a C11) e o utilitário `mak
 
 ```bash
 sudo apt update
-sudo apt install build-essential# trabalho_estacionamento
+sudo apt install build-essential
