@@ -170,7 +170,6 @@ static void verificar_fila(NoAVL **arvore_pos, NoAVL **arvore_vagas,
       int pos;
       desenfileirar(fila);
       pos = ocupar_vaga(arvore_pos, arvore_vagas, ocupado_cm, reg->id, reg->tam, escolhida);
-      /* altera apenas o estado na tabela hash, sem remover e reinserir */
       reg->inicio = pos;
       reg->estado = 'E';
       printf("Veiculo %d saiu da fila e estacionou em %.2f m.\n", reg->id, pos / 100.0);
