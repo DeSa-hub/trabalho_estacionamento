@@ -3,10 +3,10 @@
 
 typedef struct
   {
-  int inicio;     /* posicao inicial em cm */
-  int tam;        /* tamanho do trecho em cm */
-  int ocupado;    /* 1 = ocupado, 0 = livre */
-  int id_veiculo; /* id do veiculo se ocupado, -1 se livre */
+  int inicio;
+  int tam;
+  int ocupado;
+  int id_veiculo;
   } Trecho;
 
 typedef struct NoAVL

@@ -4,9 +4,9 @@
 typedef struct NoHash
   {
   int id;
-  int tam;        /* tamanho em cm */
-  int inicio;     /* posicao em cm, -1 se estiver na fila */
-  char estado;    /* 'E' estacionado, 'A' aguardando */
+  int tam;
+  int inicio;
+  char estado;
   struct NoHash *prox;
   } NoHash;
 
