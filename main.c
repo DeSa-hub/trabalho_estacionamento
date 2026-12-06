@@ -37,7 +37,6 @@ static void mostrar_estado(NoAVL *arvore_pos, NoAVL *arvore_vagas,
   printf("--------------------------------------------------\n");
   }
 
-/* aloca o veiculo no inicio da vaga escolhida e atualiza as duas arvores */
 static int ocupar_vaga(NoAVL **arvore_pos, NoAVL **arvore_vagas, int *ocupado_cm,
                        int id, int tam_cm, Trecho vaga) 
   {
@@ -227,7 +226,6 @@ static void operacao_saida(NoAVL **arvore_pos, NoAVL **arvore_vagas,
   no_ant = antecessor_pos(*arvore_pos, pos_ini);
   no_suc = sucessor_pos(*arvore_pos, pos_ini);
 
-  /* copia os dados dos vizinhos antes de alterar a arvore */
   tem_ant_livre = (no_ant != NULL && !no_ant->dado.ocupado);
   tem_suc_livre = (no_suc != NULL && !no_suc->dado.ocupado);
   if (tem_ant_livre) ant_dado = no_ant->dado;
