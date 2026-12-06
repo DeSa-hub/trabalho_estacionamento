@@ -198,7 +198,6 @@ NoAVL *buscar_avl(NoAVL *raiz, Trecho chave, FuncCmp cmp)
   return NULL;
   }
 
-/* desce na arvore de vagas procurando a menor vaga que comporte tam_min */
 NoAVL *buscar_menor_vaga(NoAVL *raiz, int tam_min) 
   {
   NoAVL *candidato = NULL;
