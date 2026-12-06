@@ -1,10 +1,3 @@
-/*
- * Trabalho Pratico - Estacionamento em uma via
- * Disciplina: Estrutura de Dados - IFMS Campus Tres Lagoas
- * Aluno(s): [SEU NOME AQUI]
- * Arvore balanceada escolhida: Arvore AVL
- */
-
 #include <stdio.h>
 #include <stdlib.h>
 #include "avl.h"
